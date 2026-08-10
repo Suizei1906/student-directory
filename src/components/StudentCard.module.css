@@ -1,0 +1,36 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  font-family: sans-serif;
+  background-color: #fafafa;
+  color: #222;
+}
+
+.card h2 {
+  color: #222;
+  margin: 0 0 8px 0;
+}
+
+.card p {
+  color: #222;
+  margin: 4px 0;
+}
+
+.probation {
+  border: 2px solid #d32f2f;
+  background-color: #fff5f5;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  background: linear-gradient(135deg, #ffd700, #ffb700);
+  color: #333;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
