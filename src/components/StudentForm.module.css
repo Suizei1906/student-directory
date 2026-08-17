@@ -1,0 +1,20 @@
+.form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 16px;
+}
+
+.input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+  background-color: #fff;
+  color: #222;
+}
+
+.input::placeholder {
+  color: #888;
+}
